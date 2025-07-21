@@ -40,7 +40,7 @@ end</code></pre>
 
   <p>Explore:</p>
   <ul>
-    <li>📘 <a href="./Syntax/v0.1">Remiel v0.1 Syntax Guide</a></li>
+    <li>📘 /Syntax/v0.1">Remiel v0.1 Syntax Guide</li>
     <li>📙 <a href="./Examples">Examples & Snippets</a></li>
     <li>🧪 <a href="./RSL">Remiel Standard Library (RSL)</a></li>
     <li>🔬 <a href="./AI">AI & Neural Network Integration</a></li>
