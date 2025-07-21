@@ -73,8 +73,8 @@ end</code></pre>
   <p>We welcome all contributors! Whether you're helping fix bugs, writing docs, building examples, or designing features—Remiel is open to your ideas.</p>
   <ul>
     <li><a href="./Contributing">Contributing Guide</a></li>
-    <li><a href="https://github.com/RemielProgrammingLanguage/Remiel/issues">Reporting Issues</a></li>
-    <li><a href="https://github.com/RemielProgrammingLanguage/Remiel/issues"> Git Repository </a></li>
+    <li><a href="https://github.com/RemielProgrammingLanguage/Remiel">GitHub Repository</a></li>
+    <li><a href="https://github.com/RemielProgrammingLanguage/Remiel/issues"> Reporting Issues </a></li>
     <li><em>Join the Discord/Forum/Community (coming soon)</em></li>
   </ul>
 
