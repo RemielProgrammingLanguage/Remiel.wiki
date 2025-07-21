@@ -72,7 +72,7 @@ end</code></pre>
   <h2>🤝 Contributing</h2>
   <p>We welcome all contributors! Whether you're helping fix bugs, writing docs, building examples, or designing features—Remiel is open to your ideas.</p>
   <ul>
-    <li><a href="./Contributing">Contributing Guide</a></li>
+    <li>Contributing Guide Coming Soon </li>
     <li><a href="https://github.com/RemielProgrammingLanguage/Remiel">GitHub Repository</a></li>
     <li><a href="https://github.com/RemielProgrammingLanguage/Remiel/issues"> Reporting Issues </a></li>
     <li><em>Join the Discord/Forum/Community (coming soon)</em></li>
