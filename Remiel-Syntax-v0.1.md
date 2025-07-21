@@ -113,7 +113,7 @@ end</code></pre>
 
   <p><strong>“Write less. Express more. Think in Remiel.”</strong></p>
 
-  <p><a href="./rsl.html">Next → Standard Library (RSL)</a></p>
+  <p> Next → Standard Library (RSL) </p>
 
 </body>
 </html>
