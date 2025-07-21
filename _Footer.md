@@ -3,8 +3,6 @@
   <p>© 2025 Neuron Innovation Network • All rights reserved</p>
   <p>
     <a href="https://github.com/RemielProgrammingLanguage/Remiel" target="_blank" style="color: #3498db; text-decoration: none;">GitHub Repo</a> • 
-    <a href="./Language-Overview.html" style="color: #3498db; text-decoration: none;">Docs</a> • 
-    <a href="./Contributing.html" style="color: #3498db; text-decoration: none;">Contribute</a>
-  </p>
+</p>
   <p style="margin-top: 1em; font-style: italic;">"Write less. Express more. Think in Remiel."</p>
 </footer>
