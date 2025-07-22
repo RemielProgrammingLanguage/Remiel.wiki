@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
- 
+  
 </head>
 <body>
 
@@ -20,31 +20,49 @@
   </ul>
 
   <h2>📚 RSL Module Highlights</h2>
-  <dl>
-    <dt>remiel.core</dt>
-    <dd>Essential language helpers like math operations, system utilities, and flow controls.</dd>
 
-    <dt>remiel.text</dt>
-    <dd>Text processing functions: trimming, splitting, case conversion, and concatenation.</dd>
-
-    <dt>remiel.list</dt>
-    <dd>List operations including adding, removing, searching, and iterating over collections.</dd>
-
-    <dt>remiel.ai</dt>
-    <dd>AI agent creation, neural network definition, training utilities, and prediction APIs.</dd>
-
-    <dt>remiel.blockchain</dt>
-    <dd>Smart contract deployment, wallet management, and transaction sending functions.</dd>
-
-    <dt>remiel.event</dt>
-    <dd>Event declaration, triggering, and handling for reactive and game-driven programs.</dd>
-
-    <dt>remiel.file</dt>
-    <dd>File input/output support for text, JSON, and list data types.</dd>
-
-    <dt>remiel.tooling</dt>
-    <dd>Compiler helpers, lexer, parser utilities, and code generation functions.</dd>
-  </dl>
+  <table>
+    <thead>
+      <tr>
+        <th>Module</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>remiel.core</td>
+        <td>Essential language helpers like math operations, system utilities, and flow controls.</td>
+      </tr>
+      <tr>
+        <td>remiel.text</td>
+        <td>Text processing functions: trimming, splitting, case conversion, and concatenation.</td>
+      </tr>
+      <tr>
+        <td>remiel.list</td>
+        <td>List operations including adding, removing, searching, and iterating over collections.</td>
+      </tr>
+      <tr>
+        <td>remiel.ai</td>
+        <td>AI agent creation, neural network definition, training utilities, and prediction APIs.</td>
+      </tr>
+      <tr>
+        <td>remiel.blockchain</td>
+        <td>Smart contract deployment, wallet management, and transaction sending functions.</td>
+      </tr>
+      <tr>
+        <td>remiel.event</td>
+        <td>Event declaration, triggering, and handling for reactive and game-driven programs.</td>
+      </tr>
+      <tr>
+        <td>remiel.file</td>
+        <td>File input/output support for text, JSON, and list data types.</td>
+      </tr>
+      <tr>
+        <td>remiel.tooling</td>
+        <td>Compiler helpers, lexer, parser utilities, and code generation functions.</td>
+      </tr>
+    </tbody>
+  </table>
 
   <h2>💡 Example Usage Snippets</h2>
 
